@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkerp_analytics=self.webpackChunkerp_analytics||[]).push([[5996],{65996(e,t,a){a.r(t),a.d(t,{default:()=>o}),a(54726);var c=a(73426),h=a(76950),i=a(62519),s=a(74848);const o=function(){return(0,s.jsx)(c.p,{testIdPrefix:"rpt-bao-cao-chi-phi-khac",pageId:"baocao-chi-phi-khac",titleIconClass:"fas fa-receipt",labels:i.N.baoCaoChiPhiKhac,fetchReport:h.E.getInvestmentOtherCost,exportPath:"/accounting/investment-other-cost/export-excel",exportFilePrefix:"chi-phi-khac"})}}}]);
+//# sourceMappingURL=5996.7180eaa4.linm-erp-analytics.js.map
