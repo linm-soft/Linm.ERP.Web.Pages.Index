@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkerp_analytics=self.webpackChunkerp_analytics||[]).push([[9727],{99727(t,a,c){c.r(a),c.d(a,{default:()=>e}),c(54726);var i=c(73329),o=c(74848);const e=function(){return(0,o.jsx)(i.A,{title:"Sổ cái tài khoản (lên cho tất cả các tài khoản)",testIdPrefix:"rpt-so-cai-tat-ca-tai-khoan-nkc",pageId:"baocao-so-cai-tat-ca-tai-khoan-nkc",exportFilePrefix:"so-cai-tat-ca-tai-khoan-nkc",errorToastFallback:"Không tải được sổ cái tất cả tài khoản",drillTarget:"/baocao/so-chi-tiet"})}}}]);
+//# sourceMappingURL=9727.8f0eed39.linm-erp-analytics.js.map
