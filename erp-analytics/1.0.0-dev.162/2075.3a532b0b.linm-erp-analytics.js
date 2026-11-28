@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkerp_analytics=self.webpackChunkerp_analytics||[]).push([[2075],{32075(t,a,c){c.r(a),c.d(a,{default:()=>e}),c(54726);var i=c(34108),o=c(74848);const e=function(){return(0,o.jsx)(i.A,{title:"Sổ cái của một tài khoản",testIdPrefix:"rpt-so-cai-mot-tai-khoan-nkc",pageId:"baocao-so-cai-mot-tai-khoan-nkc",exportFilePrefix:"so-cai-mot-tai-khoan-nkc",errorToastFallback:"Không tải được sổ cái tài khoản"})}}}]);
+//# sourceMappingURL=2075.3a532b0b.linm-erp-analytics.js.map

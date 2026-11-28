@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkerp_analytics=self.webpackChunkerp_analytics||[]).push([[9629],{99629(t,n,c){c.r(n),c.d(n,{default:()=>h}),c(54726);var a=c(15298),e=c(74848);const h=function(){return(0,e.jsx)(a.A,{title:"Sổ tổng hợp tài khoản chữ T",testIdPrefix:"rpt-so-tong-hop-chu-t-nkc",pageId:"baocao-so-tong-hop-chu-t-nkc",errorToastFallback:"Không tải được sổ tổng hợp tài khoản chữ T"})}}}]);
+//# sourceMappingURL=9629.cc062d59.linm-erp-analytics.js.map
