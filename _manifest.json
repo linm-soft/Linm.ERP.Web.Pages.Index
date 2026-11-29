@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T15:00:52.288Z",
+  "timestamp": "2026-11-29T16:33:42.883Z",
   "publicUrl": "",
   "microfrontends": {
     "@linm/root-config": {
@@ -84,10 +84,10 @@
       ]
     },
     "@linm/erp-analytics": {
-      "url": "/erp-analytics/1.0.0-dev.188/linm-erp-analytics.d6e58096.js",
-      "filename": "linm-erp-analytics.d6e58096.js",
-      "version": "1.0.0-dev.188",
-      "timebuild": "2026-11-29T15:00:52.298Z",
+      "url": "/erp-analytics/1.0.0-dev.189/linm-erp-analytics.96afb482.js",
+      "filename": "linm-erp-analytics.96afb482.js",
+      "version": "1.0.0-dev.189",
+      "timebuild": "2026-11-29T16:33:42.894Z",
       "routes": [
         "baocao"
       ]
